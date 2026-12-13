@@ -1,0 +1,243 @@
+@import url("https://fonts.googleapis.com/css2?family=Clicker+Script&family=Comic+Relief:wght@400;700&display=swap");
+@import "tailwindcss";
+@import "animate.css";
+
+html {
+  scroll-behavior: smooth;
+}
+
+.ball {
+  position: absolute;
+  top: -10vh;
+  left: -10vw;
+  animation: ballFall 5s ease-out 1 forwards;
+}
+
+@keyframes ballFall {
+  0% {
+    translate: 0 0;
+    scale: 1 1;
+    display: block;
+  }
+  10% {
+    translate: 25vw calc(110vh - 40px);
+    scale: 1 1;
+    animation-timing-function: ease-out;
+  }
+  12% {
+    translate: 25vw calc(110vh - 40px);
+    scale: 1.14 0.86;
+    animation-timing-function: linear;
+  }
+  12.5% {
+    translate: 25vw calc(110vh - 40px);
+    scale: 1.14 0.86;
+    animation-timing-function: linear;
+  }
+
+  16% {
+    translate: 27.3vw 98.6vh;
+    scale: 1.02 0.98;
+  }
+  20% {
+    translate: 28.9vw 93.2vh;
+    scale: 1 1;
+  }
+  24% {
+    translate: 30.5vw 89vh;
+    scale: 0.99 1.01;
+  }
+  28% {
+    translate: 32.3vw 86.4vh;
+    scale: 0.98 1.02;
+  }
+  32% {
+    translate: 34vw 86vh;
+    scale: 0.97 1.03;
+    animation-timing-function: ease-in;
+  }
+  36% {
+    translate: 35.6vw 86.4vh;
+    scale: 0.98 1.02;
+  }
+  40% {
+    translate: 37.2vw 89vh;
+    scale: 0.99 1.01;
+  }
+  44% {
+    translate: 38.9vw 93.2vh;
+    scale: 1 1;
+  }
+  48% {
+    translate: 40.5vw 98.6vh;
+    scale: 1.02 0.98;
+  }
+
+  50% {
+    translate: 41vw calc(110vh - 40px);
+    scale: 1.07 0.93;
+    animation-timing-function: ease-out;
+  }
+
+  53% {
+    translate: 42.2vw 104vh;
+    scale: 1.03 0.97;
+  }
+  56% {
+    translate: 43.2vw 101vh;
+    scale: 1.01 0.99;
+  }
+  60% {
+    translate: 44.4vw 98.5vh;
+    scale: 0.99 1.01;
+  }
+  63% {
+    translate: 45vw 98vh;
+    scale: 0.99 1.01;
+    animation-timing-function: ease-in;
+  }
+  66% {
+    translate: 45.7vw 98.5vh;
+    scale: 0.99 1.01;
+  }
+  70% {
+    translate: 46.9vw 102vh;
+    scale: 1.01 0.99;
+  }
+  72% {
+    translate: 47.7vw 105vh;
+    scale: 1.01 0.99;
+  }
+
+  73% {
+    translate: 48vw calc(110vh - 40px);
+    scale: 1.02 0.98;
+    animation-timing-function: ease-out;
+  }
+
+  90% {
+    translate: calc(60vw - 20px) calc(110vh - 40px);
+    scale: 1 1;
+    animation-timing-function: ease-in-out;
+    opacity: 1;
+  }
+  92% {
+    translate: calc(60vw - 20px) calc(110vh - 40px);
+    scale: 60 60;
+    opacity: 1;
+    display: block;
+  } 99% {
+    translate: calc(60vw - 20px) calc(110vh - 40px);
+    scale: 60 60;
+    opacity: 0;
+    display: block;
+  }
+  100% {
+    translate: calc(60vw - 20px) calc(110vh - 40px);
+    scale: 60 60;
+    opacity: 0;
+    display: none;
+  }
+}
+
+@keyframes wiggleFloat {
+  0% {
+    transform: rotate(0deg) translateX(22px) scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: rotate(180deg) translateX(22px) scale(1.25);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(360deg) translateX(22px) scale(1);
+    opacity: 0.6;
+  }
+}
+
+.animate-wiggle-float {
+  animation: wiggleFloat linear infinite;
+}
+
+@keyframes leafWaveRight {
+  0%,
+  100% {
+    rotate: -10deg;
+  }
+  50% {
+    rotate: 0deg;
+  }
+}
+.leafWaveRight {
+  animation: leafWaveRight 10s ease-in-out infinite;
+}
+
+@keyframes leafWaveLeft {
+  0%,
+  100% {
+    rotate: 10deg;
+  }
+  50% {
+    rotate: 0deg;
+  }
+}
+.leafWaveLeft {
+  animation: leafWaveLeft 10s ease-in-out infinite;
+}
+
+@keyframes teddyFall {
+  from{
+    transform: translate(0) rotate(0);
+    opacity: 1;
+
+  }70%{
+    opacity: 1;
+  }to{
+transform: translate(130px ,0px) ;
+rotate:50deg;
+opacity: 0;
+  }
+}
+
+.teddyFall{
+  animation: teddyFall 1s linear 500ms;
+
+}
+
+@keyframes hammer {
+
+  from{
+    rotate: 40deg;
+  }to{
+    rotate: -45deg;
+  }
+  
+}
+
+.hammer{
+  animation: hammer 1s ease ;
+  transform-origin: right;
+
+}
+
+@import "tailwindcss";
+
+@keyframes snowfall {
+  0% {
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(101vh)  rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.snowflake {
+  animation: snowfall linear infinite;
+}
