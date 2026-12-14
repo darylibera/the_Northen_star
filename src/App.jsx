@@ -653,7 +653,7 @@ function App() {
 
                 <div className="relative">
                   <img
-                    src="./src/assets/elf.png"
+                    src="../src/assets/elf.png"
                     alt="Christmas Elf"
                     className="relative z-10 w-46 object-contain drop-shadow-[0_10px_20px_rgba(0,120,0,0.1)]"
                   />
@@ -665,7 +665,7 @@ function App() {
                     className={`w-23 absolute top-19.5 right-25 scale-x-70 rotate-40 z-0 ${
                       hammer > 0 ? "hammer" : ""
                     }`}
-                    src="./src/assets/elfArm.png"
+                    src="../src/assets/elfArm.png"
                     alt="arm"
                   />
 
@@ -677,7 +677,7 @@ function App() {
 
                   <img
                     className="w-32 z-10 absolute top-1/2 translate-20 left-2/3"
-                    src="./src/assets/box.png"
+                    src="../src/assets/box.png"
                     alt="box"
                   />
 
