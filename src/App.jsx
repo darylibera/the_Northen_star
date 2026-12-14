@@ -1,8 +1,6 @@
 import { useEffect, useState } from "react";
 import { FaStar } from "react-icons/fa";
 import { BsSnow2 } from "react-icons/bs";
-import { IoMoon } from "react-icons/io5";
-import { BsFillSunFill } from "react-icons/bs";
 import ps5 from "./assets/ps5.webp";
 import elf from "./assets/elf.png";
 import elfArm from "./assets/elfArm.png";
