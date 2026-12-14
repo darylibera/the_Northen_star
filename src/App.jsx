@@ -51,15 +51,15 @@ function App() {
         <div className="ball w-10 h-10 rounded-full bg-[radial-gradient(ellipse_at_70%_30%,#fd6a6a_0%,#aa0000_55%,#4a0000_100%)] shadow-[inset_4px_-4px_8px_rgba(0,0,0,0.7),inset_-2px_2px_4px_rgba(255,255,255,0.45),-4px_4px_6px_rgba(0,0,0,0.4)] z-100"></div>
 
         <div className="fixed bg-[#001812] h-screen w-full">
-          {Array(20)
-            .fill("✦")
+          {Array(30)
+            .fill("🟄")
             .map((each) => (
               <span
                 className="absolute opacity-20 animate-pulse text-[#d4af37]"
                 style={{
                   top: `${Math.random() * 100}vh`,
                   left: `${Math.random() * 100}vw`,
-                  fontSize: `${Math.random() * 10 + 4}px`,
+                  fontSize: `${Math.random() * 10 + 10}px`,
                 }}
               >
                 {each}
@@ -406,7 +406,7 @@ function App() {
 
           <section
             id="explore"
-            className="relative grid grid-cols-1 md:grid-cols-2 justify-items-center w-full min-h-screen bg-[#001812] text-white font-['Comic_Relief',system-ui] transition-all duration-300 overflow-hidden scroll-mt-10"
+            className="relative grid grid-cols-1 md:grid-cols-2 justify-items-center w-full min-h-screen bg-transparent text-white font-['Comic_Relief',system-ui] transition-all duration-300 overflow-hidden scroll-mt-10"
           >
             <div className="absolute top-10 left-0 w-full z-20 text-center px-4">
               <p className="text-[#d4af37] text-xs md:text-sm tracking-[0.4em] uppercase mb-2">
@@ -666,7 +666,7 @@ function App() {
                   <div className="absolute w-5 aspect-square rounded-full bg-[#f00b1aee] shadow-[inset_0_0_3px_#700008] top-25 right-23 z-5" />
 
                   <img
-                    key={hammer}
+                  key={`Arm-${hammer}`}
                     className={`w-23 absolute top-19.5 right-25 scale-x-70 rotate-40 z-0 ${
                       hammer > 0 ? "hammer" : ""
                     }`}
