@@ -3,6 +3,11 @@ import { FaStar } from "react-icons/fa";
 import { BsSnow2 } from "react-icons/bs";
 import { IoMoon } from "react-icons/io5";
 import { BsFillSunFill } from "react-icons/bs";
+import ps5 from "./assets/ps5.webp";
+import elf from "./assets/elf.png";
+import elfArm from "./assets/elfArm.png";
+import frontBox from "./assets/frontBox.png";
+import box from "./assets/box.png";
 
 import "./App.css";
 
@@ -16,7 +21,7 @@ const toys = [
   "https://freepngimg.com/thumb/wolverine/85814-toy-lego-wolverine-heroes-super-avengers-marvel.png",
   "https://freepngimg.com/thumb/toy_story/109055-story-toy-character-free-photo.png",
   "https://freepngimg.com/thumb/one_piece/23435-2-one-piece-zoro-transparent-background.png",
-  "./src/assets/ps5.webp",
+  ps5,
 ];
 
 function App() {
@@ -653,7 +658,7 @@ function App() {
 
                 <div className="relative">
                   <img
-                    src="../src/assets/elf.png"
+                    src={elf}
                     alt="Christmas Elf"
                     className="relative z-10 w-46 object-contain drop-shadow-[0_10px_20px_rgba(0,120,0,0.1)]"
                   />
@@ -665,24 +670,24 @@ function App() {
                     className={`w-23 absolute top-19.5 right-25 scale-x-70 rotate-40 z-0 ${
                       hammer > 0 ? "hammer" : ""
                     }`}
-                    src="../src/assets/elfArm.png"
+                    src={elfArm}
                     alt="arm"
                   />
 
                   <img
                     className="w-32 z-1 absolute top-1/2 translate-20 left-2/3"
-                    src="./src/assets/frontBox.png"
+                    src={frontBox}
                     alt="box"
                   />
 
                   <img
                     className="w-32 z-10 absolute top-1/2 translate-20 left-2/3"
-                    src="../src/assets/box.png"
+                    	src={box}
                     alt="box"
                   />
 
                   <img
-                    key={`teddy-${hammer}`}
+                    key={hammer}
                     className={`w-13 h-16 object-contain z-5 opacity-0 absolute top-1/2 translate-y-9 left-1/2 translate-x-17 teddyFall ${
                       hammer > 0 ? "playTeddy" : ""
                     }`}
