@@ -126,7 +126,8 @@ html {
     scale: 60 60;
     opacity: 1;
     display: block;
-  } 99% {
+  }
+  99% {
     translate: calc(60vw - 20px) calc(110vh - 40px);
     scale: 60 60;
     opacity: 0;
@@ -139,8 +140,6 @@ html {
     display: none;
   }
 }
-
-
 
 @keyframes leafWaveRight {
   0%,
@@ -169,39 +168,38 @@ html {
 }
 
 @keyframes teddyFall {
-  from{
+  from {
     transform: translate(0);
     rotate: 0deg;
     opacity: 1;
-
-  }70%{
+  }
+  70% {
     opacity: 1;
-  }to{
-transform: translate(130px ,0px) ;
-rotate:50deg;
-opacity: 0;
+  }
+  to {
+    transform: translate(130px, 0px);
+    rotate: 50deg;
+    opacity: 0;
   }
 }
 
-.teddyFall{
+.teddyFall {
   animation: teddyFall 1s linear 500ms forwards;
-
+   transform-origin: bottom left;
 }
 
 @keyframes hammer {
-
-  from{
+  from {
     rotate: 40deg;
-  }to{
+  }
+  to {
     rotate: -45deg;
   }
-  
 }
 
-.hammer{
-  animation: hammer 1s ease ;
+.hammer {
+  animation: hammer 1s ease;
   transform-origin: right;
-
 }
 
 @import "tailwindcss";
@@ -217,7 +215,7 @@ opacity: 0;
     opacity: 0.85;
   }
   100% {
-    transform: translateY(101vh)  rotate(360deg);
+    transform: translateY(101vh) rotate(360deg);
     opacity: 0;
   }
 }
