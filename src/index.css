@@ -170,7 +170,8 @@ html {
 
 @keyframes teddyFall {
   from{
-    transform: translate(0) rotate(0);
+    transform: translate(0);
+    rotate: 0deg;
     opacity: 1;
 
   }70%{
