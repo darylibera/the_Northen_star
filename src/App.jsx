@@ -801,7 +801,7 @@ function App() {
                 <h2 className="text-[3.5rem] md:text-[4rem] leading-[1.1] text-white mb-8 font-['Clicker_Script',cursive]">
                   Before the Red Suit
                   <br />
-                  <span className="text-[#dfb11b]"> The Bishop's Secret</span>
+                  <span className="text-[#dfb11b]"> Santa's True Origin</span>
                 </h2>
 
                 <div className="space-y-3 text-[#fafafa] text-sm md:text-lg leading-relaxed font-['Comic_Relief',system-ui] py-3 border-l-2 border-y rounded-s-xl rounded-e-sm border-[#d4af37]/30 pl-6 pr-2 max-h-[50vh] overflow-y-auto [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-[#d4af37]/50 [&::-webkit-scrollbar-thumb]:rounded-full">
