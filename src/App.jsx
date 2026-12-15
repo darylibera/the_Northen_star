@@ -68,7 +68,7 @@ function App() {
                 style={{
                   top: `${Math.random() * 100}vh`,
                   left: `${Math.random() * 100}vw`,
-                  fontSize: `${Math.random() * 10 + 10}px`,
+                  fontSize: `${Math.random() * 10 + 5}px`,
                 }}
               >
                 {each}
@@ -440,9 +440,9 @@ function App() {
 
           <section
             id="explore"
-            className="relative min-h-[85vh] md:min-h-screen grid grid-cols-1 md:grid-cols-2 justify-items-center w-full bg-transparent text-white font-['Comic_Relief',system-ui] transition-all duration-300 overflow-hidden scroll-mt-10"
+            className="relative min-h-[85vh] md:min-h-screen flex flex-col gap-1 w-full bg-transparent text-white font-['Comic_Relief',system-ui] transition-all duration-300 overflow-hidden scroll-mt-10"
           >
-            <div className="absolute top-10 left-0 w-full z-20 text-center px-4">
+            <div className=" w-full z-20 text-center px-4">
               <p className="text-[#d4af37] text-xs md:text-sm tracking-[0.4em] uppercase mb-2">
                 A Little Christmas Wonder
               </p>
@@ -452,7 +452,8 @@ function App() {
               <div className="w-24 h-px bg-[#d4af37]/60 mx-auto mt-3" />
             </div>
 
-            <div className="min-h-screen flex items-end md:items-center justify-center w-full pt-15 md:pt-0">
+            <div className="grid grid-cols-1 md:grid-cols-2 justify-items-center">
+              <div className="md:min-h-screen flex  items-center justify-center w-full pt-15 md:pt-0">
               <div className="w-140 h-135 relative overflow-clip rounded-b-[205px]">
                 <img
                   className="w-full h-157 object-cover"
@@ -574,6 +575,7 @@ function App() {
                   ✦ Merry Christmas ✦
                 </div>
               </article>
+            </div>
             </div>
           </section>
 
@@ -773,14 +775,14 @@ function App() {
             <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
               <div className="relative flex justify-center drop-shadow-[0_0_15px_#d4af37]/30 md:drop-shadow-[0_0_50px_#d4af37]/30">
                 <div className="p-3 border-2 border-[#d4af37]/50 w-fit rounded-t-full">
-                  <div className="relative h-[70vh] max-h-150 w-full max-w-112.5 rounded-t-full rounded-b-3xl overflow-hidden shadow-[0_0px_50px_rgba(0,0,0,0.8)] border-2 border-[#d4af37]/50 group">
+                  <div className="relative h-fit md:h-[70vh] max-h-150 w-full max-w-112.5 rounded-t-full rounded-b-3xl overflow-hidden shadow-[0_0px_50px_rgba(0,0,0,0.8)] border-2 border-[#d4af37]/50 group">
                     <img
                       src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Jaroslav_%C4%8Cerm%C3%A1k_%281831_-_1878%29_-_Sv._Mikul%C3%A1%C5%A1_%28cropped%29.jpg/250px-Jaroslav_%C4%8Cerm%C3%A1k_%281831_-_1878%29_-_Sv._Mikul%C3%A1%C5%A1_%28cropped%29.jpg"
                       alt="Saint Nicholas"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
                     />
 
-                    <div className="absolute inset-0 bg-linear-to-t from-[#001812] via-transparent to-transparent"></div>
+                    
 
                     <div className="absolute bottom-4 left-8">
                       <p className="text-[#d4af37] text-xs font-bold text-shadow-[0_0_8px_black] tracking-widest uppercase font-['Comic_Relief',system-ui]">
