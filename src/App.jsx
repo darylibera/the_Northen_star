@@ -99,41 +99,41 @@ function App() {
             <nav className="max-w-7xl mx-auto flex items-center justify-between px-5 py-3 bg-[#001812]/90 backdrop-blur-xl border border-[#d4af37]/40 rounded-xl shadow-[0_5px_25px_#0008,inset_0_1px_5px_#d4af3715]">
               <a
                 href="#Home"
-                className="font-['Clicker_Script',cursive] text-3xl md:text-4xl text-[#dfb11b] drop-shadow-[0_0_8px_#d4af3740] flex w-fit items-center gap-3"
+                className="font-['Clicker_Script',cursive] text-3xl md:text-4xl text-[#dfb11b] drop-shadow-[0_0_8px_#d4af3740] flex w-fit items-center gap-1 sm:gap-3"
               >
-                <span className="hidden md:block">The Northen Star</span><span className=" md:hidden">NS</span> <span className="text-[#c80000]">✦</span>
+                <span className="hidden md:block">The Northen Star</span><span className=" md:hidden">NS</span> <span className="text-[#c80000] text-lg md:text-2xl">✦</span>
               </a>
 
-              <div className="flex items-center gap-7 text-sm tracking-widest text-white/80 font-['Comic_Relief',system-ui]">
+              <div className="flex items-center gap-7 text-sm tracking-widest text-white/80 font-['Comic_Relief',system-ui] mx-2">
                 <a
                   href="#birth"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                  <span className="hidden lg:block">Birth</span>  <span className="lg:hidden text-[1.5rem]"><MdCake /></span>
+                  <span className="hidden lg:block">Birth</span>  <span className="lg:hidden text-[1.3rem]"><MdCake /></span>
                 </a>
                 <a
                   href="#santa"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                  <span className="hidden lg:block">Santa</span>  <span className="lg:hidden text-[1.5rem]"><FaSleigh /></span>
+                  <span className="hidden lg:block">Santa</span>  <span className="lg:hidden text-[1.3rem]"><FaSleigh /></span>
                 </a>
                 <a
                   href="#explore"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                    <span className="hidden lg:block">Explore</span>  <span className="lg:hidden text-[1.5rem]"><MdTouchApp /></span>
+                    <span className="hidden lg:block">Explore</span>  <span className="lg:hidden text-[1.3rem]"><MdTouchApp /></span>
                 </a>
                 <a
                   href="#craft"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                   <span className="hidden lg:block">Craft</span>  <span className="lg:hidden text-[1.5rem]"><GiFlatHammer /></span>
+                   <span className="hidden lg:block">Craft</span>  <span className="lg:hidden text-[1.3rem]"><GiFlatHammer /></span>
                 </a>
                 <a
                   href="#history"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                  <span className="hidden lg:block">History</span>  <span className="lg:hidden text-[1.5rem]"><GiSandsOfTime /></span>
+                  <span className="hidden lg:block">History</span>  <span className="lg:hidden text-[1.3rem]"><GiSandsOfTime /></span>
                 </a>
               </div>
 
@@ -164,7 +164,7 @@ function App() {
                   className={`relative z-10 ${isSnow ? "animate-spin" : ""}`}
                 />
                 <span className="relative z-10">
-                  Snow {isSnow ? "On" : "Off"}
+                  <span className="hidden md:inline">Snow</span> {isSnow ? "On" : "Off"}
                 </span>
               </button>
             </nav>
@@ -728,10 +728,8 @@ function App() {
                     src={currentToy}
                     alt="toy"
                   />
-                </div>
-
-                <button
-                  className="absolute bottom-0 bg-linear-to-b from-[#ff0000] to-[#500000] text-[1.5rem] px-8 py-1 rounded-full tracking-widest cursor-pointer font-['Comic_Relief',system-ui] shadow-[0_4px_10px_#0007,inset_1px_2px_4px_#fff7] overflow-hidden text-white"
+                   <button
+                  className="absolute -bottom-20 left-7 bg-linear-to-b from-[#ff0000] to-[#500000] text-[1.5rem] px-8 py-1 rounded-full tracking-widest cursor-pointer font-['Comic_Relief',system-ui] shadow-[0_4px_10px_#0007,inset_1px_2px_4px_#fff7] overflow-hidden text-white"
                   onClick={() => {
                     setCurrentToy(
                       toys[Math.floor(Math.random() * toys.length)],
@@ -761,6 +759,9 @@ function App() {
                     ))}
                   Craft
                 </button>
+                </div>
+
+               
               </div>
             </div>
           </section>
