@@ -172,7 +172,7 @@ function App() {
 
           <section
             id="Home"
-            className="relative min-h-screen w-full items-center flex justify-center overflow-hidden z-0 animate__animated animate__fadeInUpBig animate__faster"
+            className="relative min-h-[70vh] md:min-h-screen w-full items-center flex justify-center overflow-hidden z-0 animate__animated animate__fadeInUpBig animate__faster"
           >
 
             <div className="absolute top-[15%] left-[15%] w-2 h-2 rounded-full bg-[#ffe9a3] shadow-[0_0_12px_5px_rgba(255,215,100,0.4)] animate-pulse" />
@@ -440,7 +440,7 @@ function App() {
 
           <section
             id="explore"
-            className="relative grid grid-cols-1 md:grid-cols-2 justify-items-center w-full min-h-screen bg-transparent text-white font-['Comic_Relief',system-ui] transition-all duration-300 overflow-hidden scroll-mt-10"
+            className="relative min-h-[85vh] md:min-h-screen grid grid-cols-1 md:grid-cols-2 justify-items-center w-full bg-transparent text-white font-['Comic_Relief',system-ui] transition-all duration-300 overflow-hidden scroll-mt-10"
           >
             <div className="absolute top-10 left-0 w-full z-20 text-center px-4">
               <p className="text-[#d4af37] text-xs md:text-sm tracking-[0.4em] uppercase mb-2">
@@ -579,7 +579,7 @@ function App() {
 
           <section
             id="craft"
-            className="relative min-h-screen w-full overflow-hidden bg-transparent px-6 md:px-16 py-16 flex items-center scroll-mt-10"
+            className="relative min-h-[70vh] md:min-h-screen w-full overflow-hidden bg-transparent px-6 md:px-16 py-16 flex items-center scroll-mt-10"
           >
             <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-12">
               <div className="relative z-10 flex flex-col justify-center text-center md:text-left">
@@ -768,7 +768,7 @@ function App() {
 
           <section
             id="history"
-            className="bg-transparent min-h-screen w-full relative overflow-hidden flex flex-col justify-center px-8 md:px-20 py-10 scroll-mt-10"
+            className="bg-transparent min-h-[70vh] md:min-h-screen w-full relative overflow-hidden flex flex-col justify-center px-8 md:px-20 py-10 scroll-mt-10"
           >
             <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
               <div className="relative flex justify-center drop-shadow-[0_0_15px_#d4af37]/30 md:drop-shadow-[0_0_50px_#d4af37]/30">
