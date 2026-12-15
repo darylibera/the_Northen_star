@@ -6,6 +6,15 @@ html {
   scroll-behavior: smooth;
 }
 
+::-webkit-scrollbar{
+  width: 5px;
+  height: 3px;
+}
+::-webkit-slider-thumb{
+  color: #d4af37;
+  background: #d4af37;
+}
+
 .ball {
   position: absolute;
   top: -10vh;
@@ -189,7 +198,6 @@ html {
   0% {
     transform: rotate(0deg) translate(0, 0);
     opacity: 1;
-    animation-timing-function: linear;
   }
   70% {
     opacity: 1;
@@ -220,8 +228,6 @@ html {
 
 }
 
-@import "tailwindcss";
-
 @keyframes snowfall {
   0% {
     opacity: 0;
@@ -240,4 +246,44 @@ html {
 
 .snowflake {
   animation: snowfall linear infinite;
+}
+
+@keyframes strech {
+  0%,
+  100% {
+    transform: scale(1, 1);
+  }
+  30% {
+    transform: scale(1.08, 0.92);
+  }
+  50% {
+    transform: scale(0.95, 1.05);
+  }
+  75% {
+    transform: scale(1.03, 0.98);
+  }
+}
+.rubberButton:hover {
+  animation: strech 0.6s ease-in-out;
+  cursor: pointer;
+}
+
+
+@keyframes cardHover {
+  0% {
+    transform: rotate(0deg) translateX(22px) scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: rotate(180deg) translateX(22px) scale(1.25);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(360deg) translateX(22px) scale(1);
+    opacity: 0.6;
+  }
+}
+
+.cardHover:hover{
+  animation: cardHover 5s ease-in-out infinite ;
 }

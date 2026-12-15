@@ -6,8 +6,18 @@ import elf from "./assets/elf.png";
 import elfArm from "./assets/elfArm.png";
 import frontBox from "./assets/frontBox.png";
 import box from "./assets/box.png";
-
+import christStory from "./assets/christ.json";
+import Card from "./components/Card";
 import "./App.css";
+import { MdCake } from "react-icons/md";
+import { FaSleigh } from "react-icons/fa";
+import { MdTouchApp } from "react-icons/md";
+import { GiFlatHammer } from "react-icons/gi";
+import { GiSandsOfTime } from "react-icons/gi";
+
+
+
+
 
 const toys = [
   "https://freepngimg.com/thumb/toy/123573-plush-free-transparent-image-hq.png",
@@ -27,7 +37,6 @@ function App() {
   const [color, setColor] = useState("gold");
   const [bright, setBright] = useState(30);
   const [isSnow, setIsSnow] = useState(false);
-  const [isDay, setIsDay] = useState(false);
 
   const snowflake = Array(100).fill(<BsSnow2 style={{ color: "white" }} />);
 
@@ -43,14 +52,16 @@ function App() {
   const [currentToy, setCurrentToy] = useState(toys[0]);
   const [hammer, setHammer] = useState(0);
 
+
+
   return (
     <>
-      <main className="bg-[#001812] w-full h-screen relative">
+      <main className={`bg-[#001812] w-full h-screen relative scroll-smooth ${sectionOneVisibile ? "overflow-auto" : "overflow-hidden"}`}>
         <div className="ball w-10 h-10 rounded-full bg-[radial-gradient(ellipse_at_70%_30%,#fd6a6a_0%,#aa0000_55%,#4a0000_100%)] shadow-[inset_4px_-4px_8px_rgba(0,0,0,0.7),inset_-2px_2px_4px_rgba(255,255,255,0.45),-4px_4px_6px_rgba(0,0,0,0.4)] z-100"></div>
 
         <div className="fixed bg-[#001812] h-screen w-full">
           {Array(30)
-            .fill("🟄")
+            .fill(<>&#128964;</>)
             .map((each) => (
               <span
                 className="absolute opacity-20 animate-pulse text-[#d4af37]"
@@ -75,7 +86,7 @@ function App() {
                 animationDelay: `${Math.random() * 10}s`,
                 animationDuration: `${Math.random() * 10 + 5}s`,
                 fontSize: Math.floor(Math.random() * 7) + 4,
-                transform: `translateX(${Math.random() * 40 - 20}vh) rotateZ(${Math.random() * 360}deg)`,
+                transform: `translateX(${Math.random() * 40 - 20}vh) rotate(${(Math.random() * 360)+30}deg)`,
               }}
             >
               {snow}
@@ -88,62 +99,64 @@ function App() {
             <nav className="max-w-7xl mx-auto flex items-center justify-between px-5 py-3 bg-[#001812]/90 backdrop-blur-xl border border-[#d4af37]/40 rounded-xl shadow-[0_5px_25px_#0008,inset_0_1px_5px_#d4af3715]">
               <a
                 href="#Home"
-                className="font-['Clicker_Script',cursive] text-3xl md:text-4xl text-[#dfb11b] drop-shadow-[0_0_8px_#d4af3740]"
+                className="font-['Clicker_Script',cursive] text-3xl md:text-4xl text-[#dfb11b] drop-shadow-[0_0_8px_#d4af3740] flex w-fit items-center gap-3"
               >
-                The Northen Star <span className="text-[#c80000]">✦</span>
+                <span className="hidden md:block">The Northen Star</span><span className=" md:hidden">NS</span> <span className="text-[#c80000]">✦</span>
               </a>
 
-              <div className="hidden md:flex items-center gap-7 text-sm tracking-widest text-white/80 font-['Comic_Relief',system-ui]">
+              <div className="flex items-center gap-7 text-sm tracking-widest text-white/80 font-['Comic_Relief',system-ui]">
                 <a
-                  href="#Home"
+                  href="#birth"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                  Home
+                  <span className="hidden lg:block">Birth</span>  <span className="lg:hidden text-[1.5rem]"><MdCake /></span>
                 </a>
                 <a
                   href="#santa"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                  Santa
+                  <span className="hidden lg:block">Santa</span>  <span className="lg:hidden text-[1.5rem]"><FaSleigh /></span>
                 </a>
                 <a
                   href="#explore"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                  Explore
+                    <span className="hidden lg:block">Explore</span>  <span className="lg:hidden text-[1.5rem]"><MdTouchApp /></span>
                 </a>
                 <a
                   href="#craft"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                  Craft
+                   <span className="hidden lg:block">Craft</span>  <span className="lg:hidden text-[1.5rem]"><GiFlatHammer /></span>
                 </a>
                 <a
                   href="#history"
                   className="hover:text-[#dfb11b] transition-colors"
                 >
-                  History
+                  <span className="hidden lg:block">History</span>  <span className="lg:hidden text-[1.5rem]"><GiSandsOfTime /></span>
                 </a>
               </div>
 
               <button
-                className={`relative flex items-center justify-center gap-2 bg-linear-to-b ${isSnow ? "from-[#00a334] to-[#002703]" : "from-[#ff0000] to-[#500000]"} text-white text-xs px-5 w-40 py-2 rounded-full tracking-widest cursor-pointer font-['Comic_Relief',system-ui] shadow-[0_4px_10px_#0007,inset_1px_2px_4px_#fff7] overflow-hidden border border-[#d4af37]/60 transition-transform duration-300 hover:scale-105`}
+                className={`relative flex items-center justify-center gap-2 bg-linear-to-b ${isSnow ? "from-[#00a334] to-[#002703]" : "from-[#ff0000] to-[#500000]"} text-white text-xs w-30 md:w-40 py-2 rounded-full tracking-widest cursor-pointer font-['Comic_Relief',system-ui] shadow-[0_4px_10px_#0007,inset_1px_2px_4px_#fff7] overflow-hidden border border-[#d4af37]/60 transition-transform duration-300 hover:scale-105`}
                 onClick={() => setIsSnow(!isSnow)}
               >
-                {Array(40)
-                  .fill(null)
-                  .map((_, index) => (
+                {Array(70)
+                  .fill(
+                    <span className="text-shadow-[0_0_3px_gold]">&#9733;</span>,
+                  )
+                  ?.map((each, index) => (
                     <span
                       key={index}
-                      className="animate-wiggle-float absolute text-shadow-[0_0_3px_gold] text-[#ffd700] pointer-events-none"
+                      className="animate-wiggle-float absolute pointer-events-none"
                       style={{
-                        fontSize: `${Math.floor(Math.random() * 2) + 2}px`,
-                        top: `${Math.random() * 100}%`,
-                        left: `${Math.random() * 100}%`,
-                        animationDuration: `${Math.random() * 10 + 10}s`,
+                        fontSize: Math.floor(Math.random() * 3) + 1,
+                        top: Math.random() * 50,
+                        left: Math.random() * 150,
+                        animationDuration: `${Math.random() * 10 + 5}s`,
                       }}
                     >
-                      ★
+                      {each}
                     </span>
                   ))}
 
@@ -161,7 +174,6 @@ function App() {
             id="Home"
             className="relative min-h-screen w-full items-center flex justify-center overflow-hidden z-0 animate__animated animate__fadeInUpBig animate__faster"
           >
-            <div className="absolute inset-0 pointer-events-none bg-[radial-linear(ellipse_at_center,rgba(212,175,55,0.09)_0%,transparent_65%)]" />
 
             <div className="absolute top-[15%] left-[15%] w-2 h-2 rounded-full bg-[#ffe9a3] shadow-[0_0_12px_5px_rgba(255,215,100,0.4)] animate-pulse" />
             <div className="absolute top-[25%] right-[18%] w-1.5 h-1.5 rounded-full bg-white shadow-[0_0_12px_4px_rgba(255,255,255,0.3)] animate-pulse" />
@@ -224,7 +236,7 @@ function App() {
               </h1>
 
               <a
-                href="#santa"
+                href="#birth"
                 className="bg-linear-to-b from-[#002404] to-[#008f17] text-[1.5rem] px-8 py-1 rounded-full tracking-widest cursor-pointer font-['Comic_Relief',system-ui] shadow-[0_10px_10px_#0007,inset_1px_1px_4px_#fff6,0_0_15px_rgba(0,255,50,0.12)] relative overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-[0_10px_15px_#0009,inset_1px_1px_4px_#fff6,0_0_22px_rgba(0,255,50,0.3)] active:scale-95"
               >
                 {Array(70)
@@ -267,13 +279,39 @@ function App() {
           </section>
 
           <section
-            id="santa"
-            className="relative min-h-[85vh] w-full overflow-hidden px-6 md:px-16 py-12 flex items-center bg-transparent scroll-mt-10"
+            id="birth"
+            className="relative min-h-screen w-full overflow-hidden bg-transparent py-16 scroll-mt-10 flex flex-col justify-center"
           >
-            <div className="absolute inset-0 pointer-events-none bg-[radial-linear(ellipse_at_30%_50%,rgba(212,175,55,0.08),transparent_60%)]" />
+            <div className="z-10 text-center px-4 mb-10">
+              <p className="text-[#d4af37] text-xs md:text-sm tracking-[0.4em] uppercase mb-2 font-['Comic_Relief',system-ui]">
+                Behold, the Lamb of God
+              </p>
+              <h2 className="font-['Clicker_Script',cursive] text-5xl md:text-6xl text-[#dfb11b] drop-shadow-[0_0_12px_#d4af3760]">
+                The Story of Christmas
+              </h2>
+              <div className="w-24 h-px bg-[#d4af37]/60 mx-auto mt-3" />
+            </div>
 
-            <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-16">
-              <div className="relative flex items-center justify-center group">
+            <div className=" z-10 w-auto overflow-x-auto pb-6 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-[#d4af37]/50 [&::-webkit-scrollbar-thumb]:rounded-full snap-x snap-mandatory flex gap-6 mx-6 md:mx-16 rounded-2xl bg-transparent ">
+                {christStory.map((card) => (
+                  <Card key={card.id} card={card}/>
+                ))}
+              
+            </div>
+
+            <p className="relative z-10 text-center text-white/80 text-sm md:text-base font-['Comic_Relief',system-ui] px-6 mt-4">
+              <span className="text-[#d4af37]">✦</span> For unto us a Child is
+              born — the true light of Christmas{" "}
+              <span className="text-[#d4af37]">✦</span>
+            </p>
+          </section>
+
+          <section
+            id="santa"
+            className="min-h-[85vh] w-full overflow-hidden px-6 md:px-16 py-12 flex items-center bg-transparent scroll-mt-10"
+          >
+            <div className=" z-10 w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-16">
+              <div className=" flex items-center justify-center group">
                 <div className="relative w-full max-w-sm h-107 flex items-center justify-center bg-linear-to-br from-[#17432f]/60 via-[#08291f]/80 to-[#001812] border border-[#d4af37]/40 shadow-[0_20px_50px_rgba(0,0,0,0.6),0_0_40px_rgba(212,175,55,0.1)] rounded-2xl transition-transform duration-500 group-hover:scale-[1.02]">
                   <div className="absolute inset-3 border border-[#d4af37]/20 pointer-events-none rounded-xl" />
 
@@ -290,15 +328,13 @@ function App() {
                     ✦
                   </span>
 
-                  <div className="absolute inset-0 bg-[radial-linear(circle_at_center,rgba(255,255,255,0.15)_0%,transparent_60%)] pointer-events-none" />
-
                   <img
                     src="https://cdn.pngedits.com/uploads/preview/merry-christmas-santa-clus-png-download-hd-11634018153bwmvvsoaqd.png"
                     alt="Santa Claus"
                     className="relative z-10 h-[95%] max-w-[95%] object-contain drop-shadow-[0_20px_30px_rgba(0,0,0,0.7)] transition-transform duration-700 group-hover:-translate-y-2 px-3"
                   />
 
-                  <div className="absolute bottom-0 translate-y-1/2 bg-[#8f0808] border border-[#d4af37]/60 px-8 py-2 shadow-[0_10px_20px_rgba(0,0,0,0.6)] rounded-sm">
+                  <div className="absolute bottom-0 translate-y-1/2 bg-[#8f0808] border border-[#d4af37]/60 px-8 py-2 shadow-[0_10px_20px_rgba(0,0,0,0.6)] rounded-sm rubberButton">
                     <p className="text-white text-xs tracking-[0.3em] uppercase font-['Comic_Relief',system-ui]">
                       Santa Claus
                     </p>
@@ -370,7 +406,7 @@ function App() {
                 </div>
 
                 <div className="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-4">
-                  <div className="flex items-center gap-3 bg-black/40 backdrop-blur-md p-3 pr-6 rounded-xl border border-[#d4af37]/20 shadow-lg hover:border-[#d4af37]/50 transition-colors">
+                  <div className="flex items-center gap-3 bg-black/40 backdrop-blur-md p-3 pr-6 rounded-xl border border-[#d4af37]/20 shadow-lg rubberButton">
                     <div className="w-10 h-10 bg-[#c80000] flex items-center justify-center text-white text-xl rounded-lg shadow-[0_0_10px_rgba(200,0,0,0.5)]">
                       ❄
                     </div>
@@ -384,7 +420,7 @@ function App() {
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-3 bg-black/40 backdrop-blur-md p-3 pr-6 rounded-xl border border-[#d4af37]/20 shadow-lg hover:border-[#d4af37]/50 transition-colors">
+                  <div className="flex items-center gap-3 bg-black/40 backdrop-blur-md p-3 pr-6 rounded-xl border border-[#d4af37]/20 shadow-lg rubberButton">
                     <div className="w-10 h-10 bg-[#c80000] flex items-center justify-center text-white text-xl rounded-lg shadow-[0_0_10px_rgba(200,0,0,0.5)]">
                       🎁
                     </div>
@@ -416,7 +452,7 @@ function App() {
               <div className="w-24 h-px bg-[#d4af37]/60 mx-auto mt-3" />
             </div>
 
-            <div className="min-h-screen flex items-center justify-center w-full pt-15 md:pt-0">
+            <div className="min-h-screen flex items-end md:items-center justify-center w-full pt-15 md:pt-0">
               <div className="w-140 h-135 relative overflow-clip rounded-b-[205px]">
                 <img
                   className="w-full h-157 object-cover"
@@ -435,8 +471,8 @@ function App() {
               </div>
             </div>
 
-            <div className="min-h-screen flex items-center mt-10 justify-center w-full px-4">
-              <article className="relative overflow-hidden bg-linear-to-br from-[#062b20] via-[#001812] to-[#000d09] text-white w-80 h-fit flex flex-col gap-4 rounded-xl border border-[#d4af37]/60 p-5 text-center z-10 shadow-[0_12px_35px_#0009,inset_0_0_20px_#d4af3710]">
+            <div className="md:min-h-screen flex items-start md:items-center  mt-10 justify-center w-full px-4">
+              <article className="relative  overflow-hidden bg-linear-to-br from-[#062b20] via-[#001812] to-[#000d09] text-white w-80 h-fit flex flex-col gap-4 rounded-xl border border-[#d4af37]/60 p-5 text-center z-10 shadow-[0_12px_35px_#0009,inset_0_0_20px_#d4af3710]">
                 <div className="absolute top-0 left-0 w-full h-1 bg-linear-to-r from-transparent via-[#d4af37] to-transparent" />
 
                 <div>
@@ -609,7 +645,7 @@ function App() {
                 </div>
 
                 <div className="mt-4 flex flex-wrap items-center gap-3">
-                  <div className="flex items-center gap-3 bg-black/30 p-3 rounded-xl border border-white/5 shadow-lg">
+                  <div className="flex items-center gap-3 bg-black/30 p-3 rounded-xl border border-white/5 shadow-lg rubberButton">
                     <div className="w-10 h-10 bg-[#c80000] rounded-lg flex items-center justify-center text-white text-xl shadow-[0_0_15px_rgba(200,0,0,0.3)]">
                       ❄
                     </div>
@@ -623,7 +659,7 @@ function App() {
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-3 bg-black/30 p-3 rounded-xl border border-white/5 shadow-lg">
+                  <div className="flex items-center gap-3 bg-black/30 p-3 rounded-xl border border-white/5 shadow-lg rubberButton">
                     <div className="w-10 h-10 bg-[#c80000] rounded-lg flex items-center justify-center text-white text-xl shadow-[0_0_15px_rgba(200,0,0,0.3)]">
                       ✦
                     </div>
@@ -639,8 +675,8 @@ function App() {
                 </div>
               </div>
 
-              <div className="relative min-h-[80vh] flex flex-col items-center justify-start gap-5">
-                <h5 className="text-[#d4af37] text-3xl md:text-4xl lg:text-5xl font-['Clicker_Script',cursive]">
+              <div className="relative min-h-[80vh] flex flex-col items-start ms-10 sm:items-center sm:ms-0 justify-start gap-5">
+                <div className="w-full flex flex-col items-center"><h5 className="text-[#d4af37] text-3xl md:text-4xl lg:text-5xl font-['Clicker_Script',cursive]">
                   you have Crafted
                 </h5>
 
@@ -652,7 +688,7 @@ function App() {
                     src={currentToy}
                     alt={currentToy}
                   />
-                </div>
+                </div></div>
 
                 <div className="relative">
                   <img
@@ -664,7 +700,7 @@ function App() {
                   <div className="absolute w-5 aspect-square rounded-full bg-[#f00b1aee] shadow-[inset_0_0_3px_#700008] top-25 right-23 z-5" />
 
                   <img
-                  key={`Arm-${hammer}`}
+                    key={`Arm-${hammer}`}
                     className={`w-23 absolute top-19.5 right-25 scale-x-70 rotate-40 z-0 ${
                       hammer > 0 ? "hammer" : ""
                     }`}
@@ -680,7 +716,7 @@ function App() {
 
                   <img
                     className="w-32 z-10 absolute top-1/2 translate-20 left-2/3"
-                    	src={box}
+                    src={box}
                     alt="box"
                   />
 
@@ -850,7 +886,7 @@ function App() {
                   </p>
                 </div>
 
-                <div className="mt-4 flex items-center gap-4 bg-black/30 p-4 rounded-xl border border-white/5 w-fit shadow-lg">
+                <div className="mt-4 flex items-center gap-4 bg-black/30 p-4 rounded-xl border border-white/5 w-fit shadow-lg rubberButton">
                   <div className="w-10 h-10 rounded-full bg-[#c80000] flex items-center justify-center text-white font-bold text-lg shadow-[0_0_15px_rgba(200,0,0,0.5)]">
                     270
                   </div>
@@ -903,7 +939,7 @@ function App() {
 
                   <div className="flex flex-col gap-3 text-sm text-white/60">
                     {[
-                      ["Home", "#Home"],
+                      ["Birth", "#birth"],
                       ["About Santa", "#santa"],
                       ["Christmas Experience", "#explore"],
                       ["Toy Factory", "#craft"],
