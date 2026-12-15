@@ -771,7 +771,7 @@ function App() {
             className="bg-transparent min-h-screen w-full relative overflow-hidden flex flex-col justify-center px-8 md:px-20 py-10 scroll-mt-10"
           >
             <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
-              <div className="relative flex justify-center drop-shadow-[0_0_50px_#d4af37]/30 mt-25 md:mt-0">
+              <div className="relative flex justify-center drop-shadow-[0_0_15px_#d4af37]/30 md:drop-shadow-[0_0_50px_#d4af37]/30">
                 <div className="p-3 border-2 border-[#d4af37]/50 w-fit rounded-t-full">
                   <div className="relative h-[70vh] max-h-150 w-full max-w-112.5 rounded-t-full rounded-b-3xl overflow-hidden shadow-[0_0px_50px_rgba(0,0,0,0.8)] border-2 border-[#d4af37]/50 group">
                     <img
