@@ -677,7 +677,7 @@ function App() {
                 </div>
               </div>
 
-              <div className="relative min-h-[80vh] flex flex-col items-start ms-10 sm:items-center sm:ms-0 justify-start gap-5">
+              <div className="relative min-h-[70vh] md:min-h-[80vh] flex flex-col items-start ms-10 sm:items-center sm:ms-0 justify-start gap-5">
                 <div className="w-full flex flex-col items-center"><h5 className="text-[#d4af37] text-3xl md:text-4xl lg:text-5xl font-['Clicker_Script',cursive]">
                   you have Crafted
                 </h5>
@@ -770,12 +770,12 @@ function App() {
 
           <section
             id="history"
-            className="bg-transparent min-h-[70vh] md:min-h-screen w-full relative overflow-hidden flex flex-col justify-center px-8 md:px-20 py-10 scroll-mt-10"
+            className="bg-transparent min-h-[70vh] md:min-h-screen w-full relative overflow-hidden flex flex-col justify-center px-8 md:px-20 md:py-10 py-5 scroll-mt-10"
           >
             <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
-              <div className="relative flex justify-center drop-shadow-[0_0_15px_#d4af37]/30 md:drop-shadow-[0_0_50px_#d4af37]/30">
+              <div className="relative flex justify-center drop-shadow-[0_0_5px_#d4af37]/30 md:drop-shadow-[0_0_50px_#d4af37]/30">
                 <div className="p-3 border-2 border-[#d4af37]/50 w-fit rounded-t-full">
-                  <div className="relative h-fit md:h-[70vh] max-h-150 w-full max-w-112.5 rounded-t-full rounded-b-3xl overflow-hidden shadow-[0_0px_50px_rgba(0,0,0,0.8)] border-2 border-[#d4af37]/50 group">
+                  <div className="relative h-[60vh] md:h-[70vh] max-h-150 w-full max-w-112.5 rounded-t-full rounded-b-3xl overflow-hidden shadow-[0_0px_50px_rgba(0,0,0,0.8)] border-2 border-[#d4af37]/50 group">
                     <img
                       src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Jaroslav_%C4%8Cerm%C3%A1k_%281831_-_1878%29_-_Sv._Mikul%C3%A1%C5%A1_%28cropped%29.jpg/250px-Jaroslav_%C4%8Cerm%C3%A1k_%281831_-_1878%29_-_Sv._Mikul%C3%A1%C5%A1_%28cropped%29.jpg"
                       alt="Saint Nicholas"
