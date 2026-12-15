@@ -61,7 +61,7 @@ function App() {
 
         <div className="fixed bg-[#001812] h-screen w-full">
           {Array(30)
-            .fill(<>&#128964;</>)
+            .fill(<>✦</>)
             .map((each) => (
               <span
                 className="absolute opacity-20 animate-pulse text-[#d4af37]"
