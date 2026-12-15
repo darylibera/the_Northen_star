@@ -280,7 +280,7 @@ function App() {
 
           <section
             id="birth"
-            className="relative min-h-screen w-full overflow-hidden bg-transparent py-16 scroll-mt-10 flex flex-col justify-center"
+            className="relative min-h-[70vh] md:min-h-screen w-full overflow-hidden bg-transparent py-16 scroll-mt-10 flex flex-col justify-center"
           >
             <div className="z-10 text-center px-4 mb-10">
               <p className="text-[#d4af37] text-xs md:text-sm tracking-[0.4em] uppercase mb-2 font-['Comic_Relief',system-ui]">
